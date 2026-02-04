@@ -2,15 +2,15 @@
 This  social media analysis provides a comprehensive analysis of the social media data of a company to discover engagement ratio,user segregation and RFM analysis.
 
 ## **Table of contents**
--[Dashboard Preview](#dashboard-preview)
--[Problem objectives](#problem-objectives)
--[Dataset](#dataset)
--[Tools & Technologies](#tools--technologies)
--[Methodology](#methology)
--[key findings](#key-findings)
--[Recommendation](#recommendations)
--[Contributions](#contributions)
--[License](#license)
+- [Dashboard Preview](#dashboard-preview)
+- [Problem objectives](#problem-objectives)
+- [Dataset](#dataset)
+- [Tools & Technologies](#tools--technologies)
+- [Methodology](#methology)
+- [key findings](#key-findings)
+- [Recommendation](#recommendations)
+- [Contributions](#contributions)
+- [License](#license)
 
 ## Dashboard Preview
 ![Dashboard](outputs/Social%20media.png)
@@ -38,7 +38,7 @@ Postgresql:
         comments and 7 other columns.
 
 ## Tools & Technologies
-    Python(pandas,numpy,matplolib,scikit-learn)
+    Python(pandas,numpy,matplolib,seaborn,scikit-learn)
     SQL (PostgreSQL)
     Tableau
     Git & Github 
@@ -53,7 +53,7 @@ The first 4 key questions were answered with Python while the rest was answered 
 6. Aggregations and customer analysis 
 
 ## Key findings 
-The top engagement day of the week is monday ,followed by friday.
+The top engagement day of the week is friday.
 The top users engagement is fostered by controversial posts or ragabaits,or engagement farming posts , It seems to be working.
 Our top year by engagement was 2022 but the biggest percentage jump was from 2020 to 2021, this was mainly driven by the covid 19 sit-at-home.
 Users in our best engagement year are different from the overal best users by engagement .
