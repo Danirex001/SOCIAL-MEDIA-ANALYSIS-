@@ -90,6 +90,3 @@ SELECT
 SELECT 
 * 
 FROM rfm_scores;
---cohort analysis
-
-	SELECT * FROM med;
