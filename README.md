@@ -15,6 +15,8 @@ This  social media analysis provides a comprehensive analysis of the social medi
 ## Dashboard Preview
 ![Dashboard](outputs/Social%20media.png)
 
+To interact with the Dashboard in tableau public click :[here](https://github.com/Danirex001/SOCIAL-MEDIA-ANALYSIS-)
+
 ## Problem objectives 
 Social media posts analysis of different individuals.
 key questions (first 4  answered with Python, then the rest by PostgreSQL).
